@@ -1,0 +1,26 @@
+# secrets
+.env
+.secrets/
+*.json.key
+
+# python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+
+# data
+data/*.db
+data/*.db-journal
+data/backups/
+
+# generated artifacts (kept in repo by default — comment out to ignore)
+# briefs/
+# drafts/
+# reports/
+
+# editor
+.vscode/
+.idea/
+*.swp
