@@ -27,11 +27,11 @@ cp .env.example .env
 #    then edit .env and follow GSC_SETUP.md to provision the GSC service account
 
 # 3. Initialize the database
-python migrate.py
-python seed.py                  # imports the worksheet keywords + content calendar
+python3 migrate.py
+python3 seed.py                  # imports the worksheet keywords + content calendar
 
 # 4. Run the loop manually first (skip GSC ingest until creds are ready)
-python loop.py --skip-ingest
+python3 loop.py --skip-ingest
 
 # 5. Read today's report
 ls reports/
